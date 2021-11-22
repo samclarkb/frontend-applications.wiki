@@ -1,4 +1,5 @@
 ## Dag 1 maandag (22/11/21):
+We zijn de dag begonnen met een presentatie over wat React.js is.  
 
 ## Dag 2 maandag (23/11/21):
 
