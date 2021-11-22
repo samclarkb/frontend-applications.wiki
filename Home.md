@@ -1,6 +1,6 @@
 Welkom op mijn Frontend Applications wiki!
 
-## :calendar: Logboek
+## :calendar: [Logboek](https://github.com/samclarkb/frontend-applications/wiki/Logboek)
 
 ## :notebook_with_decorative_cover: Notities 
 
