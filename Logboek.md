@@ -10,6 +10,22 @@ Ik was redelijk gefrustreerd, omdat dit bijna de hele dag heeft geduurd. Dit res
 Ik heb nog geen goed beeld van wat er de aankomende twee weken van ons veracht wordt en dat vind ik erg jammer.
 
 ## Dag 2 maandag (23/11/21):
+Vandaag is Angelo de dag begonnen met een presentatie over useState en useEffect. Omdat ik niet gelijk alles begreep, heb ik zelf nog extra onderzoek gedaan naar deze twee bergippen. [Hier](https://github.com/samclarkb/frontend-applications/wiki/Notities#react) vind je de bevindingen die ik heb gedaan. Na de uitleg ben ik gelijk aan de slag gegaan met het fetchen van de data. Ik gebruik weer de zelfde API die ik de afgelopen twee vakken ook heb gebruikt.
+
+Het fetchen van de data verliep in het begin redelijk soepel. Al snel was het me gelukt om binnen de app.js de data van de externe API binnen te halen. Met gebruik van _Fetch_ was het gemakkelijk om de data binnen te halen. Vervolgens wilde ik het fetch gedeelte in een component zetten, zodat mijn code overzichtelijk blijft. Hier had ik iets meer moeite mee.
+
+Door de onderstaande code in de app.js te zetten
+
+```js
+const [json, setJson] = useState(null)
+	useEffect(() => {
+		dataOphalen().then(data => setJson(data))
+	})
+```
+
+Om eerlijk te zijn begrijp ik nog niet precies wat er gebeurd. Ik vind dat nu nog niet heel erg, maar het doet me wel beseffen dat ik er dieper moet induiken
+
+Nadat het fetchen eindelijk gelukt was ben ik gaan nadenken over een concept voor het gene wat ik moet inleveren aan het einde van dit vak.
 
 ## Dag 3 maandag (24/11/21):
 
