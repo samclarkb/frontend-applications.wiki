@@ -30,6 +30,34 @@ We zijn de dag vandaag begonnen met een gastcollege van twee oud CMD studenten. 
 
 Na het gastcollege ben ik gaan proberen om mijn project van Frontend-data in React om te zetten. Dit was een behoorlijke klus, maar met behulp van Angelo is het uiteindelijk wel gelukt. Uiteindelijk was het makkelijker dan ik had verwacht, maar zonder de hulp van Angelo was het mij nu nog niet gelukt. Ik heb een paar dingen aan de code moeten veranderen. Deze veranderingen licht ik hier even toe: 
 
+Om D3.js aan react toe te voegen, schrijf je de command ``` npm install d3```
+
+Om D3.js werkend te krijgen in React heb ik een aparte file moeten toevoegen. Deze file heb ik useD3 genoemd. Ik snap dat je D3 door middel van de onderstaande code activeert, maar wat de code precies doet snap ik nog niet helemaal.
+
+```js
+import React from 'react'
+import * as d3 from 'd3'
+
+const useD3 = (renderChartFn, dependencies) => {
+	const ref = React.useRef()
+
+	React.useEffect(() => {
+		renderChartFn(d3.select(ref.current))
+		return () => {}
+	}, dependencies)
+	return ref
+}
+
+export default useD3
+```
+
+Eén van de grootste veranderingen binnen de code is het _on change_ event. Dit heb ik niet aangepast, omdat het anders niet in React zou werken. Angelo zei dat ik het erg omstreden had geprogrammeerd, dus hij heeft mij een manier laten zien waarbij je een stuk minder code voor nodig hebt. 
+
+Met de onderstaande code zet ik default op playcount
+```js 
+const [selectedChart, setselectedChart] = useState('playcount')
+```
+
 ## Dag 4 donderdag (25/11/21):
 Ik ben vandaag begonnen met nadenken over een concept voor het eindproduct. Het lijkt mij tof om naast de barchart een cirkeldiagram toe te voegen. Deze cirkeldiagram zou ik graag willen linken met de radiobuttons, zodat er een extra interactie wordt toegevoegd aan het project. Het is de bedoeling dat de cirkeldiagram alle tien de artiesten weer geeft.
 Omdat Javascript en React redelijk nieuw voor mij zijn, wil ik het niet te moeilijk voor mezelf maken. 
