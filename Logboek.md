@@ -9,7 +9,7 @@ Ik was redelijk gefrustreerd, omdat dit bijna de hele dag heeft geduurd. Dit res
 
 Ik heb nog geen goed beeld van wat er de aankomende twee weken van ons veracht wordt en dat vind ik erg jammer.
 
-## Dag 2 maandag (23/11/21):
+## Dag 2 dinsdag (23/11/21):
 Vandaag is Angelo de dag begonnen met een presentatie over useState en useEffect. Omdat ik niet gelijk alles begreep, heb ik zelf nog extra onderzoek gedaan naar deze twee bergippen. [Hier](https://github.com/samclarkb/frontend-applications/wiki/Notities#react) vind je de bevindingen die ik heb gedaan. Na de uitleg ben ik gelijk aan de slag gegaan met het fetchen van de data. Ik gebruik weer de zelfde API die ik de afgelopen twee vakken ook heb gebruikt.
 
 Het fetchen van de data verliep in het begin redelijk soepel. Al snel was het me gelukt om binnen de app.js de data van de externe API binnen te halen. Met gebruik van _Fetch_ was het gemakkelijk om de data binnen te halen. Vervolgens wilde ik het fetch gedeelte in een component zetten, zodat mijn code overzichtelijk blijft. Hier had ik iets meer moeite mee.
@@ -25,19 +25,23 @@ const [json, setJson] = useState(null)
 
 Om eerlijk te zijn begrijp ik nog niet precies wat er gebeurd. Ik vind dat nu nog niet heel erg, maar het doet me wel beseffen dat ik er dieper moet induiken
 
-Nadat het fetchen eindelijk gelukt was ben ik gaan nadenken over een concept voor het gene wat ik moet inleveren aan het einde van dit vak.
+## Dag 3 woensdag (24/11/21):
+We zijn de dag vandaag begonnen met een gastcollege van twee oud CMD studenten. Deze twee oud studenten hebben samen met een ander persoon een bedrijf opgericht die zich bezig houdt met 3D.js. Ze lieten ons zien wat de mogelijkheden zijn met 3D.js en ze hebben beknopt uitgelegd hoe je dit kan bereiken. Voor nu is het te hoog gegrepen, maar het gastcollege heeft mij zeker geïnspireerd. Het lijkt me erg tof om iets met 3D.js te doen voor bijvoorbeeld mijn afstudeerproject. Vooral de projecten die als het ware een 3D 'dorp' hebben gemaakt vond ik erg tof.
 
-## Dag 3 maandag (24/11/21):
+Na het gastcollege ben ik gaan proberen om mijn project van Frontend-data in React om te zetten. Dit was een behoorlijke klus, maar met behulp van Angelo is het uiteindelijk wel gelukt. Uiteindelijk was het makkelijker dan ik had verwacht, maar zonder de hulp van Angelo was het mij nu nog niet gelukt. Ik heb een paar dingen aan de code moeten veranderen. Deze veranderingen licht ik hier even toe: 
 
-## Dag 4 maandag (25/11/21):
+## Dag 4 donderdag (25/11/21):
+Ik ben vandaag begonnen met nadenken over een concept voor het eindproduct. Het lijkt mij tof om naast de barchart een cirkeldiagram toe te voegen. Deze cirkeldiagram zou ik graag willen linken met de radiobuttons, zodat er een extra interactie wordt toegevoegd aan het project. Het is de bedoeling dat de cirkeldiagram alle tien de artiesten weer geeft.
+Omdat Javascript en React redelijk nieuw voor mij zijn, wil ik het niet te moeilijk voor mezelf maken. 
 
-## Dag 5 maandag (26/11/21):
+Nadat ik het concept bedacht had, ben ik onderzoek gaan doen naar de mogelijk heden.
+## Dag 5 vrijdag (26/11/21):
 
 ## Dag 6 maandag (29/11/21):
 
-## Dag 7 maandag (30/11/21):
+## Dag 7 dinsdag (30/11/21):
 
-## Dag 8 maandag (01/12/21):
+## Dag 8 woensdag (01/12/21):
 
-## Dag 9 maandag (02/12/21):
+## Dag 9 donderdag (02/12/21):
 
