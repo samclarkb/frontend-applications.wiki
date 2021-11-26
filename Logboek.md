@@ -64,6 +64,48 @@ Omdat Javascript en React redelijk nieuw voor mij zijn, wil ik het niet te moeil
 
 Nadat ik het concept bedacht had, ben ik onderzoek gaan doen naar de mogelijk heden.
 ## Dag 5 vrijdag (26/11/21):
+Vandaag ben ik begonnen met het maken van de piechart. Als eerste stap wilde ik een hardcoded piechart maken, zodat ik op een later stadium de data van de externe API er aan toe kan voegen. De hardcoded piechart bleek lastiger dan ik dacht. Ik wilde een simpele console.log() uitvoeren, maar die werkte niet. Nu is het zo dat je in een React component altijd iets moet returnen, maar dit wist ik niet. Dit soort simpele 'fouten' doen me wel beseffen dat ik me wat beter in React moet verdiepen. Ik stel dit helaas vooralsnog uit. Mijn plan is om dat volgende week te doen.
+
+```js
+const PieChart = () => {
+	const data = [2, 4, 6, 10, 12]
+
+	const ref = useD3(svg => {
+		const width = 250,
+			height = 500,
+			radius = Math.min(width, height) / 3
+
+		const g = svg
+			.append('g')
+			.attr('transform', 'translate(' + width / 3 + ',' + height / 3 + ')')
+
+		const color = d3.scaleOrdinal(['white', 'black', 'blue', 'red', 'green'])
+
+		const pie = d3.pie()
+		const arc = d3.arc().innerRadius(0).outerRadius(radius)
+		const arcs = g.selectAll('arc').data(pie(data)).enter().append('g')
+		console.log('ARCS', arcs)
+		arcs.append('path')
+			.attr('fill', function (d, i) {
+				return color(i)
+			})
+			.attr('d', arc)
+	}, [])
+
+	return (
+		<svg
+			ref={ref}
+			style={{
+				height: 250,
+				width: 500,
+			}}
+		></svg>
+	)
+}
+
+export default PieChart
+```
+
 
 ## Dag 6 maandag (29/11/21):
 
