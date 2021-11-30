@@ -19,6 +19,9 @@ funtion app() {
 export default app
 ```
 
+## Reusable Components 
+Als je components vaker dan één keer wil gebruiken dan kan dat. Stel je gebruikt meerdere buttons op je website. Al deze buttons hebben de zelfde afmetingen, maar je wilt wel een andere naam en een andere kleur voor iedere button. React heeft hier een goede oplossing voor, je kan namelijk gebruik maken van dynamische styling.
+
 ## useState
 Ten eerste kan je een useState hook alleen maar gebruiken binnen een _function component_. Je kan de hook niet toepassen op bijvoorbeeld een _class component_. Je kan ook geen _condition state_ meegeven aan een hook. Zo kan je bijvoorbeeld niet een hook in een if else statement zetten. Alle hooks die je gebruikt moeten 
 
@@ -52,6 +55,13 @@ backgroundColor: 'black'
 ```
 Deze manier vind ik iets wat overzichtelijker dan _inline style_.
 Je kan ook gewoon nog steeds een CSS file aanmaken en daar vervolgens je CSS schrijven. Het is dan wel noodzakelijk dat je de CSS file boven aan de React component import. 
+
+
+
+
+
+
+
 
 
 
