@@ -1,5 +1,5 @@
 # React
-React.js is een framework voor Javascript.
+React.js is een framework voor Javascript. het is bedacht door Facebook en het is momenteel  het populairste framework voor Javascript.
 
 ## Components 
 React is erg handig voor als je modulair wilt programmeren dit doe je met behulp van components. Door hier gebruik van te maken wordt je code leesbaarder en veel overzichtelijker. Het is een best practice om de losse componenten in de map _components_ te zetten.
