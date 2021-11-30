@@ -22,6 +22,42 @@ export default app
 ## Reusable Components 
 Als je components vaker dan één keer wil gebruiken dan kan dat. Stel je gebruikt meerdere buttons op je website. Al deze buttons hebben de zelfde afmetingen, maar je wilt wel een andere naam en een andere kleur voor iedere button. React heeft hier een goede oplossing voor, je kan namelijk gebruik maken van dynamische styling.
 
+App.js:
+```js
+import ButtonComponent from './components/ButtonComponent.js'
+
+funtion app() {
+  return(
+    <div>
+    <ButtonComponent color='green' text='hello'></ButtonComponent> // output is een groene button met daarop hello
+    <ButtonComponent color='red' text='hoi'></ButtonComponent> // output is een rode button met daarop hoi
+    </div>
+)} 
+
+export default app
+```
+ButtonComponent.js:
+```js
+funtion ButtonComponent({ color, text}) { // Je geeft color en text mee als props
+  return(
+    <div>
+    <Button style={{backgroundColor: color}}>{ text }</Button>
+    </div>
+)} 
+
+export default ButtonComponent
+```
+
+Je kan ook een standaard (default) voor props meegeven. Die geef je mee buiten de return en dat je door middel van de volgende code:
+
+```js
+button.defaultProps = {
+   color: 'black' // de standaard kleur is nu zwart
+}
+``` 
+
+
+
 ## useState
 Ten eerste kan je een useState hook alleen maar gebruiken binnen een _function component_. Je kan de hook niet toepassen op bijvoorbeeld een _class component_. Je kan ook geen _condition state_ meegeven aan een hook. Zo kan je bijvoorbeeld niet een hook in een if else statement zetten. Alle hooks die je gebruikt moeten 
 
