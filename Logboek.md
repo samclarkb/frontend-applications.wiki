@@ -141,6 +141,7 @@ g.selectAll('.arc') // dit was arcs
 	.on('mousemove', onMouseMove) // Mousemove returnt constant de coördinaten van de muis
 	.on('mouseout', onMouseOut)
 ``` 
+In de onderstaande code zie je hoe ik her voor elkaar heb gekregen om text toe te voegen aan de pie chart.
 
 ```js
 arcs.data(pie.value(d => d[selectedChart])(data))
@@ -160,6 +161,7 @@ arcs.data(pie.value(d => d[selectedChart])(data))
 	.style('font-size', 13)
 
 ```
+Wat je wellicht ook opvalt aan het bovenstaande voorbeeld is dat ik geen if else statment gebruik. door d[selectedChart] is de code meer dynamisch geworden. Ik heb dit principe nu overal toegepast waar ik voorheen een if else statment had. d[selectedChart] refereert naar de state van de radio buttons. 
 
 ## Dag 9 donderdag (02/12/21):
 
