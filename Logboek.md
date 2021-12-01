@@ -108,10 +108,58 @@ export default PieChart
 
 
 ## Dag 6 maandag (29/11/21):
+Ik ben de dag begonnen met het verzamelen van informatie over React. Deze informatie heb ik [hier](https://github.com/samclarkb/frontend-applications/wiki/Notities) genoteerd. 
 
+Hierna ben ik verder gegaan met de pie chart. Mijn plan voor vandaag was om de pie chart van data te voorzien en om de pie chart te verbinden met de radio buttons. Ik heb hiervoor een if else statement voor gebruikt. In de if statement geeft ik een bepaalde state van een radio button mee gegeven. In de onderstaande code wordt het script uitgevoerd wanneer er wordt gedrukt op de radio button met de value 'listeners'.
+
+``` js
+// Dit staat dus in een if else. Dit kleine script wordt dus drie keer heerhaalt in de code
+if(selectedChart === 'listeners'){ // listeners refereert naar een value van een radio button
+arcs.data(pie.value(d => d.listeners)(data)) 
+	.enter()
+	.append('path')
+	.attr('class', 'arc')
+	.attr('fill', function (d) {
+		return color(d)
+	})
+	.attr('d', arc)
+}
+```
+Angelo gaf aan dat dit omstreden geschreven is, dus ik ga de aankomende dagen opzoek naar een efficiëntere manier. De volgende stap is de tekst op de pie chart en de hover state.
 ## Dag 7 dinsdag (30/11/21):
+Vandaag stonden een aantal dingen op de planning. Ik wilde graag een hover statement, tekst en een transitie aan de pie chart toevoegen. Helaas is geen van alle mij vandaag gelukt. De leraren gaven gister aan niet op school te zijn vandaag, dus besloot ik vandaag om thuis te werken. Dit zorgt er natuurlijk van dat je geen vragen kan stellen. Deze dag had ik de hulp zeker kunnen gebruiken, maar gelukkig zijn Vincent en Angelo er morgen wel. Morgen een nieuwe dag met nieuwe kansen.
+
+Ik vind het wel jammer om te merken dat ik zo afhankelijk ben van hulp van de docenten. Dit is natuurlijk niet zo gek, omdat ik nog nooit met REACT hebt gewerkt en net om de hoek kom kijken bij programmeren. Maar dit is wel frustrerend, het liefst wil je het natuurlijk zelf oplossen.
 
 ## Dag 8 woensdag (01/12/21):
+Doordat ik gister niet in staat was om vragen te stellen, ben ik vandaag gelijk de dag begonnen met het stellen van vragen. Dit was een goed besluit, want dit heeft me een stuk verder gebracht.
+
+Het werd vandaag als snel duidelijk dat een transitie, i.v.m. de tijd die ik nog heb, te hoog gegrepen is. De hover state was een erg snel verholpen. ik paste de hover state op het verkeerde element toe. In eerste instantie had ik de hover state op de gehele pie chart gezet. In plaats daarvan heb ik hem nu op elk los stukje van de pie chart toe gepast. dit zorgt ervoor dat de hover state het weer doet.
+
+```js
+g.selectAll('.arc') // dit was arcs
+	.on('mousemove', onMouseMove) // Mousemove returnt constant de coördinaten van de muis
+	.on('mouseout', onMouseOut)
+``` 
+
+```js
+arcs.data(pie.value(d => d[selectedChart])(data))
+	.enter()
+	.append('text')
+	.text(function (d) {
+		const scores = data.map(d => parseInt(d[selectedChart])) // parseInt zorgt ervoor dat ik van een sring een number maakt
+		const totalScores = scores.reduce(
+			(previousScore, currentScore) => previousScore + currentScore, // berekent het totaal, zodat ik het percentage kan uitrekenen
+		0)
+	return Math.round((d.data[selectedChart] / totalScores) * 100) + '%' // berekent het percentage})
+	.attr('transform', function (d) {
+		return 'translate(' + arc.centroid(d) + ')'
+	})
+	.attr('fill', 'white')
+	.attr('text-anchor', 'middle') // positionering van de tekst
+	.style('font-size', 13)
+
+```
 
 ## Dag 9 donderdag (02/12/21):
 
