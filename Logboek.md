@@ -141,7 +141,7 @@ g.selectAll('.arc') // dit was arcs
 	.on('mousemove', onMouseMove) // Mousemove returnt constant de coördinaten van de muis
 	.on('mouseout', onMouseOut)
 ``` 
-In de onderstaande code zie je hoe ik her voor elkaar heb gekregen om text toe te voegen aan de pie chart.
+In de onderstaande code zie je hoe ik her voor elkaar heb gekregen om text toe te voegen aan de pie chart. met de const totalScores tel ik alle nummers van een specifieke property bij elkaar op. Deze const gebruik vervolgens dan weer om het percentage te berekenen. 
 
 ```js
 arcs.data(pie.value(d => d[selectedChart])(data))
