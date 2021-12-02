@@ -124,13 +124,6 @@ export default app
 Net zoals useState is useEffect ook een React hook. met useEffect zet je een side effect in gang wanneer er iets anders binnen de code gebeurd. De useEffect wordt iedere keer uitgevoerd wanneer de _app function_ wordt gerenderd. De tweede parameter van de useEffect is een array. In deze array stop je values waar de useState als het ware naar luistert. Wanneer een value binnen de array van de useEffect ergens wordt ge updatet, wordt de useEffect uitgevoerd.
 
 
-```js
-import React, { useState, useEffect } from 'react' // importeren useState en useEffect
-
-
-export default app
-```
-
 
 
 
