@@ -161,7 +161,12 @@ arcs.data(pie.value(d => d[selectedChart])(data))
 	.style('font-size', 13)
 
 ```
-Wat je wellicht ook opvalt aan het bovenstaande voorbeeld is dat ik geen if else statment gebruik. door d[selectedChart] is de code meer dynamisch geworden. Ik heb dit principe nu overal toegepast waar ik voorheen een if else statment had. d[selectedChart] refereert naar de state van de radio buttons. 
+Wat je wellicht ook opvalt aan het bovenstaande voorbeeld is dat ik geen if else statement gebruik. door d[selectedChart] is de code meer dynamisch geworden. Ik heb dit principe nu overal toegepast waar ik voorheen een if else statement had. d[selectedChart] refereert naar de state van de radio buttons. 
 
 ## Dag 9 donderdag (02/12/21):
+Ik ben vandaag begonnen met het verbeteren van mijn tooltip. De tooltip van mijn pie chart gaf precies dezelfde data weer als de tooltip van de bar chart en dat vond ik een beetje overbodig. Ik heb er nu voor gezorgd dat de tooltip op de pie chart alleen de naam van de artiest laat zien. Dit was makkelijker gezegd dan gedaan, na het aanpassen van de tooltip bleef de tooltip de data van de bar chart weergeven. Na lang gekloot te hebben kwam ik erachter dat de tooltip overschreven werd, omdat beide tooltips de zelfde class hadden. Ik heb simpel weg twee classes gemaakt en dit heeft het probleem verholpen. Ik heb ook de positie van de tooltip aangepast. Omdat de pie chart helemaal aan de rechter kant van het scherm staat was de tooltip bij de buitenste waardes niet meer te zien. Door de X as aan te passen heb ik het probleem opgelost.
+
+```js
+.style('left', xPosition - 210 + 'px')
+```
 
