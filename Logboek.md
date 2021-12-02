@@ -169,4 +169,10 @@ Ik ben vandaag begonnen met het verbeteren van mijn tooltip. De tooltip van mijn
 ```js
 .style('left', xPosition - 210 + 'px')
 ```
+Hierna heb ik aan Angelo gevraagd of hij me kon helpen met het laten corresponderen van de kleuren. Dit bleek achteraf niet heel lastig. Alle kleuren die gebruik staan nu in een constante genaamd COLORS en deze constant staat in app.js. Deze constant geef ik mee aan de _setJson_ zodat deze wordt meegegeven aan de bar en pie chart.
 
+```js
+.map((d, i) => ({ ...d, color: COLORS[i % COLORS.length] })) // mocht de lengte van de artiesten groter zijn dan die van de kleuren repeat hij de kleuren.
+```
+
+Hierna heb ik mijn project online gezet via Vercel. Ondanks dit mijn eerste keer was met Vercel ging het erg soepel. Hierna heb ik mijn code nog even goed bestudeerd en wat code comments toegevoegd.
